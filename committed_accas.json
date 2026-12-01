@@ -247,7 +247,9 @@
         "evPct": 6.9,
         "oddsSource": "Avg Market Odds",
         "home": "Westerlo",
-        "away": "RAAL La Louviere"
+        "away": "RAAL La Louviere",
+        "actualScore": "2 Goals (0-2)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -493,7 +495,9 @@
         "evPct": -6.6,
         "oddsSource": "Avg Market Odds",
         "home": "Altrincham",
-        "away": "Worthing"
+        "away": "Worthing",
+        "actualScore": "4 Goals (2-2)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -985,7 +989,9 @@
         "evPct": -6.1,
         "oddsSource": "Avg Market Odds",
         "home": "Man United",
-        "away": "Brentford"
+        "away": "Brentford",
+        "actualScore": "4 Goals (0-4)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -1231,7 +1237,9 @@
         "evPct": -7,
         "oddsSource": "Avg Market Odds",
         "home": "Birmingham",
-        "away": "Bolton"
+        "away": "Bolton",
+        "actualScore": "6 Goals (2-4)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -1477,7 +1485,9 @@
         "evPct": -1,
         "oddsSource": "Avg Market Odds",
         "home": "Millwall",
-        "away": "Burnley"
+        "away": "Burnley",
+        "actualScore": "1 Goals (0-1)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -1723,7 +1733,9 @@
         "evPct": -14.5,
         "oddsSource": "Avg Market Odds",
         "home": "Leicester",
-        "away": "Mansfield"
+        "away": "Mansfield",
+        "actualScore": "1 Goals (1-0)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -1969,7 +1981,9 @@
         "evPct": -13.3,
         "oddsSource": "Avg Market Odds",
         "home": "Stockport",
-        "away": "Leyton Orient"
+        "away": "Leyton Orient",
+        "actualScore": "3 Goals (1-2)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -2215,7 +2229,9 @@
         "evPct": -8.6,
         "oddsSource": "Avg Market Odds",
         "home": "Rochdale",
-        "away": "Barnet"
+        "away": "Barnet",
+        "actualScore": "3 Goals (2-1)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -2461,22 +2477,24 @@
         "evPct": -9.5,
         "oddsSource": "Avg Market Odds",
         "home": "Swindon",
-        "away": "Chesterfield"
+        "away": "Chesterfield",
+        "actualScore": "2 Goals (0-2)",
+        "status": "Lost"
       }
     ],
     "stake": 1,
     "combinedOdds": 74.24,
     "estReturn": 74.24,
     "targetDate": "2026-11-28",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-11-28T14:03:00.787Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 10,
+    "legsWon": 5,
+    "legsLost": 4,
+    "legsPending": 1,
     "legsTotal": 10,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 56
   },
   {
     "id": "acca_1795873933318_263",
@@ -2726,7 +2744,9 @@
         "evPct": -5.8,
         "oddsSource": "Avg Market Odds",
         "home": "Birmingham",
-        "away": "Bolton"
+        "away": "Bolton",
+        "actualScore": "2-4",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -2972,7 +2992,9 @@
         "evPct": -9.5,
         "oddsSource": "Avg Market Odds",
         "home": "Salford",
-        "away": "Gillingham"
+        "away": "Gillingham",
+        "actualScore": "1-2",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -3218,7 +3240,9 @@
         "evPct": -13.9,
         "oddsSource": "Avg Market Odds",
         "home": "Carlisle",
-        "away": "Sutton"
+        "away": "Sutton",
+        "actualScore": "3-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -3464,7 +3488,9 @@
         "evPct": -16.8,
         "oddsSource": "Avg Market Odds",
         "home": "Leeds",
-        "away": "Coventry"
+        "away": "Coventry",
+        "actualScore": "3-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -3710,7 +3736,9 @@
         "evPct": -6,
         "oddsSource": "Avg Market Odds",
         "home": "West Brom",
-        "away": "Bristol City"
+        "away": "Bristol City",
+        "actualScore": "1-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -3956,7 +3984,9 @@
         "evPct": 6.2,
         "oddsSource": "Avg Market Odds",
         "home": "Westerlo",
-        "away": "RAAL La Louviere"
+        "away": "RAAL La Louviere",
+        "actualScore": "0-2",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -4202,7 +4232,9 @@
         "evPct": -9.8,
         "oddsSource": "Avg Market Odds",
         "home": "West Ham",
-        "away": "Stoke"
+        "away": "Stoke",
+        "actualScore": "1-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -4448,7 +4480,9 @@
         "evPct": -14.7,
         "oddsSource": "Avg Market Odds",
         "home": "Forest Green",
-        "away": "Tamworth"
+        "away": "Tamworth",
+        "actualScore": "3-1",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -4940,22 +4974,24 @@
         "evPct": -1.9,
         "oddsSource": "Avg Market Odds",
         "home": "Stevenage",
-        "away": "Blackpool"
+        "away": "Blackpool",
+        "actualScore": "0-0",
+        "status": "Lost"
       }
     ],
     "stake": 1,
     "combinedOdds": 117.6,
     "estReturn": 117.6,
     "targetDate": "2026-11-28",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-11-28T13:52:13.318Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 10,
+    "legsWon": 5,
+    "legsLost": 4,
+    "legsPending": 1,
     "legsTotal": 10,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 56
   },
   {
     "id": "acca_1795269614177_341",
