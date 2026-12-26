@@ -1,5 +1,1254 @@
 [
   {
+    "id": "acca_1798284558299_837",
+    "name": "5-Leg Acca (Away Win (1X2))",
+    "legs": [
+      {
+        "fixture": {
+          "home": "Dumbarton",
+          "away": "Clyde",
+          "date": "2026-12-26",
+          "time": "15:00",
+          "div": "SC3",
+          "predictedScore": "1-2",
+          "primaryValue": "Away Win",
+          "odds": {
+            "b365Home": 3.8,
+            "b365Draw": 3.8,
+            "b365Away": 1.7,
+            "avgHome": 3.7,
+            "avgDraw": 3.87,
+            "avgAway": 1.72,
+            "maxHome": 3.9,
+            "maxDraw": 4,
+            "maxAway": 1.75,
+            "psHome": null,
+            "psDraw": null,
+            "psAway": null,
+            "whHome": null,
+            "whDraw": null,
+            "whAway": null,
+            "lbHome": null,
+            "lbDraw": null,
+            "lbAway": null,
+            "b365Over25": 1.5,
+            "b365Under25": 2.5,
+            "avgOver25": 1.46,
+            "avgUnder25": 2.5,
+            "maxOver25": 1.5,
+            "maxUnder25": 2.55
+          },
+          "probabilities": {
+            "home_win_or_yes": 22,
+            "draw_or_no": 22,
+            "away_win_or_no_under": 56
+          },
+          "scoringEngine": "SQLite Calibrated Dixon-Coles, Elo & NegBin (39,070 matches)",
+          "expectedMetrics": {
+            "lambdaHomeGoals": 1.43,
+            "lambdaAwayGoals": 2.31,
+            "expectedCorners": 10.2,
+            "expectedSot": 9.7,
+            "expectedCards": 4.8,
+            "expectedFouls": 21.4,
+            "refereeMultiplier": 1.06,
+            "homeElo": 1344,
+            "awayElo": 1532
+          },
+          "marketScores": {
+            "match_outcome": {
+              "probabilities": {
+                "home_win_or_yes": 22,
+                "draw_or_no": 22,
+                "away_win_or_no_under": 56
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "1-2"
+            },
+            "home_win": {
+              "probabilities": {
+                "home_win_or_yes": 22,
+                "draw_or_no": 22,
+                "away_win_or_no_under": 56
+              },
+              "primaryValue": "Home Win",
+              "predictedScore": "1-2"
+            },
+            "away_win": {
+              "probabilities": {
+                "home_win_or_yes": 22,
+                "draw_or_no": 22,
+                "away_win_or_no_under": 56
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "1-2"
+            },
+            "match_draw": {
+              "probabilities": {
+                "home_win_or_yes": 22,
+                "draw_or_no": 22,
+                "away_win_or_no_under": 56
+              },
+              "primaryValue": "Draw",
+              "predictedScore": "1-2"
+            },
+            "both_teams_to_score": {
+              "probabilities": {
+                "home_win_or_yes": 68,
+                "draw_or_no": 32,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "BTTS - Yes",
+              "predictedScore": "1-2"
+            },
+            "total_goals_over_under_25": {
+              "probabilities": {
+                "home_win_or_yes": 66,
+                "draw_or_no": 34,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 2.5 Goals",
+              "predictedScore": "1-2"
+            },
+            "exact_goals_scored": {
+              "probabilities": {
+                "home_win_or_yes": 66,
+                "draw_or_no": 34,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "3 Goals",
+              "predictedScore": "1-2"
+            },
+            "clean_sheet": {
+              "probabilities": {
+                "home_win_or_yes": 10,
+                "draw_or_no": 90,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Dumbarton Clean Sheet - No",
+              "predictedScore": "1-2"
+            },
+            "total_cards_over_under_35": {
+              "probabilities": {
+                "home_win_or_yes": 66,
+                "draw_or_no": 34,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 3.5 Cards",
+              "predictedScore": "5 Cards"
+            },
+            "half_time_result": {
+              "probabilities": {
+                "home_win_or_yes": 17,
+                "draw_or_no": 37,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Clyde HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_home": {
+              "probabilities": {
+                "home_win_or_yes": 17,
+                "draw_or_no": 37,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Dumbarton HT Lead",
+              "predictedScore": "1-0"
+            },
+            "half_time_draw": {
+              "probabilities": {
+                "home_win_or_yes": 17,
+                "draw_or_no": 37,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_away": {
+              "probabilities": {
+                "home_win_or_yes": 17,
+                "draw_or_no": 37,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Clyde HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_goals_05_15": {
+              "probabilities": {
+                "home_win_or_yes": 75,
+                "draw_or_no": 25,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 0.5 HT",
+              "predictedScore": "1 Goal HT"
+            },
+            "total_corners_over_under": {
+              "probabilities": {
+                "home_win_or_yes": 55,
+                "draw_or_no": 45,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 9.5 Corners",
+              "predictedScore": "10 Corners"
+            },
+            "most_corners_1x2": {
+              "probabilities": {
+                "home_win_or_yes": 43,
+                "draw_or_no": 13,
+                "away_win_or_no_under": 44
+              },
+              "primaryValue": "Clyde Most Corners",
+              "predictedScore": "5-5 Corners"
+            },
+            "total_shots_on_target": {
+              "probabilities": {
+                "home_win_or_yes": 49,
+                "draw_or_no": 51,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 SOT",
+              "predictedScore": "10 SOT"
+            },
+            "win_to_nil": {
+              "probabilities": {
+                "home_win_or_yes": 21,
+                "draw_or_no": 79,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "No Win to Nil",
+              "predictedScore": "1-2"
+            },
+            "red_card_in_match": {
+              "probabilities": {
+                "home_win_or_yes": 12,
+                "draw_or_no": 88,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Red Card - No",
+              "predictedScore": "0 Red Cards"
+            },
+            "total_match_fouls": {
+              "probabilities": {
+                "home_win_or_yes": 41,
+                "draw_or_no": 59,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 22.5 Fouls",
+              "predictedScore": "21 Fouls"
+            }
+          }
+        },
+        "marketId": "match_outcome",
+        "marketName": "Away Win (1X2)",
+        "pickLabel": "Clyde to Win",
+        "selection": "Clyde to Win",
+        "probability": 56,
+        "odds": 1.72,
+        "evPct": -3.7,
+        "oddsSource": "Avg Market Odds",
+        "home": "Dumbarton",
+        "away": "Clyde"
+      },
+      {
+        "fixture": {
+          "home": "Ipswich",
+          "away": "Brentford",
+          "date": "2026-12-26",
+          "time": "15:00",
+          "div": "E0",
+          "predictedScore": "1-2",
+          "primaryValue": "Away Win",
+          "odds": {
+            "b365Home": 4.75,
+            "b365Draw": 4.1,
+            "b365Away": 1.65,
+            "avgHome": 4.47,
+            "avgDraw": 4.08,
+            "avgAway": 1.68,
+            "maxHome": 4.75,
+            "maxDraw": 4.25,
+            "maxAway": 1.72,
+            "psHome": null,
+            "psDraw": null,
+            "psAway": null,
+            "whHome": null,
+            "whDraw": null,
+            "whAway": null,
+            "lbHome": null,
+            "lbDraw": null,
+            "lbAway": null,
+            "b365Over25": 1.62,
+            "b365Under25": 2.3,
+            "avgOver25": 1.58,
+            "avgUnder25": 2.27,
+            "maxOver25": 1.62,
+            "maxUnder25": 2.3
+          },
+          "probabilities": {
+            "home_win_or_yes": 24,
+            "draw_or_no": 25,
+            "away_win_or_no_under": 51
+          },
+          "scoringEngine": "SQLite Calibrated Dixon-Coles, Elo & NegBin (39,070 matches)",
+          "expectedMetrics": {
+            "lambdaHomeGoals": 1.25,
+            "lambdaAwayGoals": 1.6,
+            "expectedCorners": 9.4,
+            "expectedSot": 8.7,
+            "expectedCards": 4.7,
+            "expectedFouls": 23.6,
+            "refereeMultiplier": 1.01,
+            "homeElo": 1544,
+            "awayElo": 1668
+          },
+          "marketScores": {
+            "match_outcome": {
+              "probabilities": {
+                "home_win_or_yes": 24,
+                "draw_or_no": 25,
+                "away_win_or_no_under": 51
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "1-2"
+            },
+            "home_win": {
+              "probabilities": {
+                "home_win_or_yes": 24,
+                "draw_or_no": 25,
+                "away_win_or_no_under": 51
+              },
+              "primaryValue": "Home Win",
+              "predictedScore": "1-2"
+            },
+            "away_win": {
+              "probabilities": {
+                "home_win_or_yes": 24,
+                "draw_or_no": 25,
+                "away_win_or_no_under": 51
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "1-2"
+            },
+            "match_draw": {
+              "probabilities": {
+                "home_win_or_yes": 24,
+                "draw_or_no": 25,
+                "away_win_or_no_under": 51
+              },
+              "primaryValue": "Draw",
+              "predictedScore": "1-2"
+            },
+            "both_teams_to_score": {
+              "probabilities": {
+                "home_win_or_yes": 57,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "BTTS - Yes",
+              "predictedScore": "1-2"
+            },
+            "total_goals_over_under_25": {
+              "probabilities": {
+                "home_win_or_yes": 57,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 2.5 Goals",
+              "predictedScore": "1-2"
+            },
+            "exact_goals_scored": {
+              "probabilities": {
+                "home_win_or_yes": 57,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "3 Goals",
+              "predictedScore": "1-2"
+            },
+            "clean_sheet": {
+              "probabilities": {
+                "home_win_or_yes": 19,
+                "draw_or_no": 81,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Ipswich Clean Sheet - No",
+              "predictedScore": "1-2"
+            },
+            "total_cards_over_under_35": {
+              "probabilities": {
+                "home_win_or_yes": 65,
+                "draw_or_no": 35,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 3.5 Cards",
+              "predictedScore": "5 Cards"
+            },
+            "half_time_result": {
+              "probabilities": {
+                "home_win_or_yes": 20,
+                "draw_or_no": 32,
+                "away_win_or_no_under": 48
+              },
+              "primaryValue": "Brentford HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_home": {
+              "probabilities": {
+                "home_win_or_yes": 20,
+                "draw_or_no": 32,
+                "away_win_or_no_under": 48
+              },
+              "primaryValue": "Ipswich HT Lead",
+              "predictedScore": "1-0"
+            },
+            "half_time_draw": {
+              "probabilities": {
+                "home_win_or_yes": 20,
+                "draw_or_no": 32,
+                "away_win_or_no_under": 48
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_away": {
+              "probabilities": {
+                "home_win_or_yes": 20,
+                "draw_or_no": 32,
+                "away_win_or_no_under": 48
+              },
+              "primaryValue": "Brentford HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_goals_05_15": {
+              "probabilities": {
+                "home_win_or_yes": 82,
+                "draw_or_no": 18,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 0.5 HT",
+              "predictedScore": "1 Goal HT"
+            },
+            "total_corners_over_under": {
+              "probabilities": {
+                "home_win_or_yes": 48,
+                "draw_or_no": 52,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 Corners",
+              "predictedScore": "9 Corners"
+            },
+            "most_corners_1x2": {
+              "probabilities": {
+                "home_win_or_yes": 57,
+                "draw_or_no": 12,
+                "away_win_or_no_under": 31
+              },
+              "primaryValue": "Ipswich Most Corners",
+              "predictedScore": "5-4 Corners"
+            },
+            "total_shots_on_target": {
+              "probabilities": {
+                "home_win_or_yes": 39,
+                "draw_or_no": 61,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 SOT",
+              "predictedScore": "9 SOT"
+            },
+            "win_to_nil": {
+              "probabilities": {
+                "home_win_or_yes": 22,
+                "draw_or_no": 78,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "No Win to Nil",
+              "predictedScore": "1-2"
+            },
+            "red_card_in_match": {
+              "probabilities": {
+                "home_win_or_yes": 9,
+                "draw_or_no": 91,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Red Card - No",
+              "predictedScore": "0 Red Cards"
+            },
+            "total_match_fouls": {
+              "probabilities": {
+                "home_win_or_yes": 57,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 22.5 Fouls",
+              "predictedScore": "24 Fouls"
+            }
+          }
+        },
+        "marketId": "match_outcome",
+        "marketName": "Away Win (1X2)",
+        "pickLabel": "Brentford to Win",
+        "selection": "Brentford to Win",
+        "probability": 51,
+        "odds": 1.68,
+        "evPct": -14.3,
+        "oddsSource": "Avg Market Odds",
+        "home": "Ipswich",
+        "away": "Brentford"
+      },
+      {
+        "fixture": {
+          "home": "Fulham",
+          "away": "Brighton",
+          "date": "2026-12-26",
+          "time": "15:00",
+          "div": "E0",
+          "predictedScore": "0-1",
+          "primaryValue": "Away Win",
+          "odds": {
+            "b365Home": 3.9,
+            "b365Draw": 3.7,
+            "b365Away": 1.91,
+            "avgHome": 3.88,
+            "avgDraw": 3.62,
+            "avgAway": 1.88,
+            "maxHome": 4,
+            "maxDraw": 3.75,
+            "maxAway": 1.93,
+            "psHome": null,
+            "psDraw": null,
+            "psAway": null,
+            "whHome": null,
+            "whDraw": null,
+            "whAway": null,
+            "lbHome": null,
+            "lbDraw": null,
+            "lbAway": null,
+            "b365Over25": 1.8,
+            "b365Under25": 2,
+            "avgOver25": 1.76,
+            "avgUnder25": 1.99,
+            "maxOver25": 1.8,
+            "maxUnder25": 2.02
+          },
+          "probabilities": {
+            "home_win_or_yes": 26,
+            "draw_or_no": 27,
+            "away_win_or_no_under": 47
+          },
+          "scoringEngine": "SQLite Calibrated Dixon-Coles, Elo & NegBin (39,070 matches)",
+          "expectedMetrics": {
+            "lambdaHomeGoals": 1.07,
+            "lambdaAwayGoals": 1.34,
+            "expectedCorners": 9.9,
+            "expectedSot": 8.8,
+            "expectedCards": 4.7,
+            "expectedFouls": 22.8,
+            "refereeMultiplier": 1.04,
+            "homeElo": 1573,
+            "awayElo": 1700
+          },
+          "marketScores": {
+            "match_outcome": {
+              "probabilities": {
+                "home_win_or_yes": 26,
+                "draw_or_no": 27,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "0-1"
+            },
+            "home_win": {
+              "probabilities": {
+                "home_win_or_yes": 26,
+                "draw_or_no": 27,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Home Win",
+              "predictedScore": "0-1"
+            },
+            "away_win": {
+              "probabilities": {
+                "home_win_or_yes": 26,
+                "draw_or_no": 27,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "0-1"
+            },
+            "match_draw": {
+              "probabilities": {
+                "home_win_or_yes": 26,
+                "draw_or_no": 27,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Draw",
+              "predictedScore": "0-1"
+            },
+            "both_teams_to_score": {
+              "probabilities": {
+                "home_win_or_yes": 50,
+                "draw_or_no": 50,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "BTTS - Yes",
+              "predictedScore": "0-1"
+            },
+            "total_goals_over_under_25": {
+              "probabilities": {
+                "home_win_or_yes": 49,
+                "draw_or_no": 51,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 2.5 Goals",
+              "predictedScore": "0-1"
+            },
+            "exact_goals_scored": {
+              "probabilities": {
+                "home_win_or_yes": 49,
+                "draw_or_no": 51,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "1 Goals",
+              "predictedScore": "0-1"
+            },
+            "clean_sheet": {
+              "probabilities": {
+                "home_win_or_yes": 23,
+                "draw_or_no": 77,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Fulham Clean Sheet - No",
+              "predictedScore": "0-1"
+            },
+            "total_cards_over_under_35": {
+              "probabilities": {
+                "home_win_or_yes": 65,
+                "draw_or_no": 35,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 3.5 Cards",
+              "predictedScore": "5 Cards"
+            },
+            "half_time_result": {
+              "probabilities": {
+                "home_win_or_yes": 29,
+                "draw_or_no": 47,
+                "away_win_or_no_under": 24
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_home": {
+              "probabilities": {
+                "home_win_or_yes": 29,
+                "draw_or_no": 47,
+                "away_win_or_no_under": 24
+              },
+              "primaryValue": "Fulham HT Lead",
+              "predictedScore": "1-0"
+            },
+            "half_time_draw": {
+              "probabilities": {
+                "home_win_or_yes": 29,
+                "draw_or_no": 47,
+                "away_win_or_no_under": 24
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_away": {
+              "probabilities": {
+                "home_win_or_yes": 29,
+                "draw_or_no": 47,
+                "away_win_or_no_under": 24
+              },
+              "primaryValue": "Brighton HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_goals_05_15": {
+              "probabilities": {
+                "home_win_or_yes": 65,
+                "draw_or_no": 35,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 0.5 HT",
+              "predictedScore": "1 Goal HT"
+            },
+            "total_corners_over_under": {
+              "probabilities": {
+                "home_win_or_yes": 53,
+                "draw_or_no": 47,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 9.5 Corners",
+              "predictedScore": "10 Corners"
+            },
+            "most_corners_1x2": {
+              "probabilities": {
+                "home_win_or_yes": 51,
+                "draw_or_no": 13,
+                "away_win_or_no_under": 36
+              },
+              "primaryValue": "Fulham Most Corners",
+              "predictedScore": "5-5 Corners"
+            },
+            "total_shots_on_target": {
+              "probabilities": {
+                "home_win_or_yes": 39,
+                "draw_or_no": 61,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 SOT",
+              "predictedScore": "9 SOT"
+            },
+            "win_to_nil": {
+              "probabilities": {
+                "home_win_or_yes": 24,
+                "draw_or_no": 76,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "No Win to Nil",
+              "predictedScore": "0-1"
+            },
+            "red_card_in_match": {
+              "probabilities": {
+                "home_win_or_yes": 14,
+                "draw_or_no": 86,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Red Card - No",
+              "predictedScore": "0 Red Cards"
+            },
+            "total_match_fouls": {
+              "probabilities": {
+                "home_win_or_yes": 51,
+                "draw_or_no": 49,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 22.5 Fouls",
+              "predictedScore": "23 Fouls"
+            }
+          }
+        },
+        "marketId": "match_outcome",
+        "marketName": "Away Win (1X2)",
+        "pickLabel": "Brighton to Win",
+        "selection": "Brighton to Win",
+        "probability": 47,
+        "odds": 1.88,
+        "evPct": -11.6,
+        "oddsSource": "Avg Market Odds",
+        "home": "Fulham",
+        "away": "Brighton"
+      },
+      {
+        "fixture": {
+          "home": "Lincoln",
+          "away": "West Brom",
+          "date": "2026-12-26",
+          "time": "15:00",
+          "div": "E1",
+          "predictedScore": "0-1",
+          "primaryValue": "Away Win",
+          "odds": {
+            "b365Home": 4.2,
+            "b365Draw": 3.3,
+            "b365Away": 1.9,
+            "avgHome": 3.92,
+            "avgDraw": 3.32,
+            "avgAway": 1.94,
+            "maxHome": 4.2,
+            "maxDraw": 3.5,
+            "maxAway": 2,
+            "psHome": null,
+            "psDraw": null,
+            "psAway": null,
+            "whHome": null,
+            "whDraw": null,
+            "whAway": null,
+            "lbHome": null,
+            "lbDraw": null,
+            "lbAway": null,
+            "b365Over25": 2.2,
+            "b365Under25": 1.67,
+            "avgOver25": 2.14,
+            "avgUnder25": 1.65,
+            "maxOver25": 2.2,
+            "maxUnder25": 1.7
+          },
+          "probabilities": {
+            "home_win_or_yes": 25,
+            "draw_or_no": 28,
+            "away_win_or_no_under": 47
+          },
+          "scoringEngine": "SQLite Calibrated Dixon-Coles, Elo & NegBin (39,070 matches)",
+          "expectedMetrics": {
+            "lambdaHomeGoals": 1.2,
+            "lambdaAwayGoals": 1.48,
+            "expectedCorners": 10.8,
+            "expectedSot": 8.4,
+            "expectedCards": 3.3,
+            "expectedFouls": 22.9,
+            "refereeMultiplier": 0.86,
+            "homeElo": 1555,
+            "awayElo": 1572
+          },
+          "marketScores": {
+            "match_outcome": {
+              "probabilities": {
+                "home_win_or_yes": 25,
+                "draw_or_no": 28,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "0-1"
+            },
+            "home_win": {
+              "probabilities": {
+                "home_win_or_yes": 25,
+                "draw_or_no": 28,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Home Win",
+              "predictedScore": "0-1"
+            },
+            "away_win": {
+              "probabilities": {
+                "home_win_or_yes": 25,
+                "draw_or_no": 28,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "0-1"
+            },
+            "match_draw": {
+              "probabilities": {
+                "home_win_or_yes": 25,
+                "draw_or_no": 28,
+                "away_win_or_no_under": 47
+              },
+              "primaryValue": "Draw",
+              "predictedScore": "0-1"
+            },
+            "both_teams_to_score": {
+              "probabilities": {
+                "home_win_or_yes": 55,
+                "draw_or_no": 45,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "BTTS - Yes",
+              "predictedScore": "0-1"
+            },
+            "total_goals_over_under_25": {
+              "probabilities": {
+                "home_win_or_yes": 47,
+                "draw_or_no": 53,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 2.5 Goals",
+              "predictedScore": "0-1"
+            },
+            "exact_goals_scored": {
+              "probabilities": {
+                "home_win_or_yes": 47,
+                "draw_or_no": 53,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "1 Goals",
+              "predictedScore": "0-1"
+            },
+            "clean_sheet": {
+              "probabilities": {
+                "home_win_or_yes": 20,
+                "draw_or_no": 80,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Lincoln Clean Sheet - No",
+              "predictedScore": "0-1"
+            },
+            "total_cards_over_under_35": {
+              "probabilities": {
+                "home_win_or_yes": 44,
+                "draw_or_no": 56,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 3.5 Cards",
+              "predictedScore": "3 Cards"
+            },
+            "half_time_result": {
+              "probabilities": {
+                "home_win_or_yes": 34,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 23
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_home": {
+              "probabilities": {
+                "home_win_or_yes": 34,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 23
+              },
+              "primaryValue": "Lincoln HT Lead",
+              "predictedScore": "1-0"
+            },
+            "half_time_draw": {
+              "probabilities": {
+                "home_win_or_yes": 34,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 23
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_away": {
+              "probabilities": {
+                "home_win_or_yes": 34,
+                "draw_or_no": 43,
+                "away_win_or_no_under": 23
+              },
+              "primaryValue": "West Brom HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_goals_05_15": {
+              "probabilities": {
+                "home_win_or_yes": 70,
+                "draw_or_no": 30,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 0.5 HT",
+              "predictedScore": "1 Goal HT"
+            },
+            "total_corners_over_under": {
+              "probabilities": {
+                "home_win_or_yes": 60,
+                "draw_or_no": 40,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 9.5 Corners",
+              "predictedScore": "11 Corners"
+            },
+            "most_corners_1x2": {
+              "probabilities": {
+                "home_win_or_yes": 26,
+                "draw_or_no": 11,
+                "away_win_or_no_under": 63
+              },
+              "primaryValue": "West Brom Most Corners",
+              "predictedScore": "5-6 Corners"
+            },
+            "total_shots_on_target": {
+              "probabilities": {
+                "home_win_or_yes": 35,
+                "draw_or_no": 65,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 SOT",
+              "predictedScore": "8 SOT"
+            },
+            "win_to_nil": {
+              "probabilities": {
+                "home_win_or_yes": 22,
+                "draw_or_no": 78,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "No Win to Nil",
+              "predictedScore": "0-1"
+            },
+            "red_card_in_match": {
+              "probabilities": {
+                "home_win_or_yes": 9,
+                "draw_or_no": 91,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Red Card - No",
+              "predictedScore": "0 Red Cards"
+            },
+            "total_match_fouls": {
+              "probabilities": {
+                "home_win_or_yes": 52,
+                "draw_or_no": 48,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 22.5 Fouls",
+              "predictedScore": "23 Fouls"
+            }
+          }
+        },
+        "marketId": "match_outcome",
+        "marketName": "Away Win (1X2)",
+        "pickLabel": "West Brom to Win",
+        "selection": "West Brom to Win",
+        "probability": 47,
+        "odds": 1.94,
+        "evPct": -8.8,
+        "oddsSource": "Avg Market Odds",
+        "home": "Lincoln",
+        "away": "West Brom"
+      },
+      {
+        "fixture": {
+          "home": "Cheltenham",
+          "away": "Port Vale",
+          "date": "2026-12-26",
+          "time": "15:00",
+          "div": "E3",
+          "predictedScore": "1-2",
+          "primaryValue": "Away Win",
+          "odds": {
+            "b365Home": 4,
+            "b365Draw": 3.5,
+            "b365Away": 1.85,
+            "avgHome": 3.85,
+            "avgDraw": 3.52,
+            "avgAway": 1.86,
+            "maxHome": 4,
+            "maxDraw": 3.7,
+            "maxAway": 1.91,
+            "psHome": null,
+            "psDraw": null,
+            "psAway": null,
+            "whHome": null,
+            "whDraw": null,
+            "whAway": null,
+            "lbHome": null,
+            "lbDraw": null,
+            "lbAway": null,
+            "b365Over25": 1.8,
+            "b365Under25": 2,
+            "avgOver25": 1.76,
+            "avgUnder25": 1.96,
+            "maxOver25": 1.8,
+            "maxUnder25": 2
+          },
+          "probabilities": {
+            "home_win_or_yes": 28,
+            "draw_or_no": 26,
+            "away_win_or_no_under": 46
+          },
+          "scoringEngine": "SQLite Calibrated Dixon-Coles, Elo & NegBin (39,070 matches)",
+          "expectedMetrics": {
+            "lambdaHomeGoals": 1.53,
+            "lambdaAwayGoals": 1.61,
+            "expectedCorners": 9.3,
+            "expectedSot": 8.2,
+            "expectedCards": 3.9,
+            "expectedFouls": 23.3,
+            "refereeMultiplier": 0.97,
+            "homeElo": 1410,
+            "awayElo": 1477
+          },
+          "marketScores": {
+            "match_outcome": {
+              "probabilities": {
+                "home_win_or_yes": 28,
+                "draw_or_no": 26,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "1-2"
+            },
+            "home_win": {
+              "probabilities": {
+                "home_win_or_yes": 28,
+                "draw_or_no": 26,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Home Win",
+              "predictedScore": "1-2"
+            },
+            "away_win": {
+              "probabilities": {
+                "home_win_or_yes": 28,
+                "draw_or_no": 26,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Away Win",
+              "predictedScore": "1-2"
+            },
+            "match_draw": {
+              "probabilities": {
+                "home_win_or_yes": 28,
+                "draw_or_no": 26,
+                "away_win_or_no_under": 46
+              },
+              "primaryValue": "Draw",
+              "predictedScore": "1-2"
+            },
+            "both_teams_to_score": {
+              "probabilities": {
+                "home_win_or_yes": 63,
+                "draw_or_no": 37,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "BTTS - Yes",
+              "predictedScore": "1-2"
+            },
+            "total_goals_over_under_25": {
+              "probabilities": {
+                "home_win_or_yes": 56,
+                "draw_or_no": 44,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 2.5 Goals",
+              "predictedScore": "1-2"
+            },
+            "exact_goals_scored": {
+              "probabilities": {
+                "home_win_or_yes": 56,
+                "draw_or_no": 44,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "3 Goals",
+              "predictedScore": "1-2"
+            },
+            "clean_sheet": {
+              "probabilities": {
+                "home_win_or_yes": 18,
+                "draw_or_no": 82,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Cheltenham Clean Sheet - No",
+              "predictedScore": "1-2"
+            },
+            "total_cards_over_under_35": {
+              "probabilities": {
+                "home_win_or_yes": 55,
+                "draw_or_no": 45,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 3.5 Cards",
+              "predictedScore": "4 Cards"
+            },
+            "half_time_result": {
+              "probabilities": {
+                "home_win_or_yes": 33,
+                "draw_or_no": 40,
+                "away_win_or_no_under": 27
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_home": {
+              "probabilities": {
+                "home_win_or_yes": 33,
+                "draw_or_no": 40,
+                "away_win_or_no_under": 27
+              },
+              "primaryValue": "Cheltenham HT Lead",
+              "predictedScore": "1-0"
+            },
+            "half_time_draw": {
+              "probabilities": {
+                "home_win_or_yes": 33,
+                "draw_or_no": 40,
+                "away_win_or_no_under": 27
+              },
+              "primaryValue": "HT Draw",
+              "predictedScore": "0-0"
+            },
+            "half_time_away": {
+              "probabilities": {
+                "home_win_or_yes": 33,
+                "draw_or_no": 40,
+                "away_win_or_no_under": 27
+              },
+              "primaryValue": "Port Vale HT Lead",
+              "predictedScore": "0-1"
+            },
+            "half_time_goals_05_15": {
+              "probabilities": {
+                "home_win_or_yes": 74,
+                "draw_or_no": 26,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 0.5 HT",
+              "predictedScore": "1 Goal HT"
+            },
+            "total_corners_over_under": {
+              "probabilities": {
+                "home_win_or_yes": 46,
+                "draw_or_no": 54,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 Corners",
+              "predictedScore": "9 Corners"
+            },
+            "most_corners_1x2": {
+              "probabilities": {
+                "home_win_or_yes": 38,
+                "draw_or_no": 13,
+                "away_win_or_no_under": 49
+              },
+              "primaryValue": "Port Vale Most Corners",
+              "predictedScore": "4-5 Corners"
+            },
+            "total_shots_on_target": {
+              "probabilities": {
+                "home_win_or_yes": 33,
+                "draw_or_no": 67,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Under 9.5 SOT",
+              "predictedScore": "8 SOT"
+            },
+            "win_to_nil": {
+              "probabilities": {
+                "home_win_or_yes": 17,
+                "draw_or_no": 83,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "No Win to Nil",
+              "predictedScore": "1-2"
+            },
+            "red_card_in_match": {
+              "probabilities": {
+                "home_win_or_yes": 10,
+                "draw_or_no": 90,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Red Card - No",
+              "predictedScore": "0 Red Cards"
+            },
+            "total_match_fouls": {
+              "probabilities": {
+                "home_win_or_yes": 55,
+                "draw_or_no": 45,
+                "away_win_or_no_under": 0
+              },
+              "primaryValue": "Over 22.5 Fouls",
+              "predictedScore": "23 Fouls"
+            }
+          }
+        },
+        "marketId": "match_outcome",
+        "marketName": "Away Win (1X2)",
+        "pickLabel": "Port Vale to Win",
+        "selection": "Port Vale to Win",
+        "probability": 46,
+        "odds": 1.86,
+        "evPct": -14.4,
+        "oddsSource": "Avg Market Odds",
+        "home": "Cheltenham",
+        "away": "Port Vale"
+      }
+    ],
+    "stake": 1,
+    "combinedOdds": 19.6,
+    "estReturn": 19.6,
+    "targetDate": "2026-12-26",
+    "status": "Pending",
+    "githubSynced": true,
+    "device": "Mobile Device",
+    "createdAt": "2026-12-26T11:29:18.299Z",
+    "legsWon": 0,
+    "legsLost": 0,
+    "legsPending": 5,
+    "legsTotal": 5,
+    "legAccuracyPct": 0
+  },
+  {
     "id": "acca_1798284104726_167",
     "name": "10-Leg Acca (Home Win (1X2))",
     "legs": [
