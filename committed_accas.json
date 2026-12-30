@@ -247,7 +247,9 @@
         "evPct": -2.2,
         "oddsSource": "Avg Market Odds",
         "home": "Dunfermline",
-        "away": "Raith"
+        "away": "Raith",
+        "actualScore": "1-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -493,7 +495,9 @@
         "evPct": -3.7,
         "oddsSource": "Avg Market Odds",
         "home": "QPR",
-        "away": "Bristol City"
+        "away": "Bristol City",
+        "actualScore": "1-1",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -739,7 +743,9 @@
         "evPct": 1.5,
         "oddsSource": "Avg Market Odds",
         "home": "Oxford",
-        "away": "Plymouth"
+        "away": "Plymouth",
+        "actualScore": "0-2",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -985,7 +991,9 @@
         "evPct": -0.9,
         "oddsSource": "Avg Market Odds",
         "home": "Fleetwood Town",
-        "away": "Crewe"
+        "away": "Crewe",
+        "actualScore": "1-1",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -1231,7 +1239,9 @@
         "evPct": -1.4,
         "oddsSource": "Avg Market Odds",
         "home": "Hartlepool",
-        "away": "Boston Utd"
+        "away": "Boston Utd",
+        "actualScore": "3-1",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -1477,7 +1487,9 @@
         "evPct": -7.2,
         "oddsSource": "Avg Market Odds",
         "home": "MK Dons",
-        "away": "Leyton Orient"
+        "away": "Leyton Orient",
+        "actualScore": "3-1",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -1723,22 +1735,24 @@
         "evPct": -8.2,
         "oddsSource": "Avg Market Odds",
         "home": "Solihull",
-        "away": "Tamworth"
+        "away": "Tamworth",
+        "actualScore": "3-1",
+        "status": "Won"
       }
     ],
     "stake": 2,
     "combinedOdds": 57.96,
     "estReturn": 115.92,
     "targetDate": "2026-12-26",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-12-26T13:19:46.252Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 7,
+    "legsWon": 4,
+    "legsLost": 3,
+    "legsPending": 0,
     "legsTotal": 7,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 57
   },
   {
     "id": "acca_1798287995108_16",
@@ -1988,7 +2002,9 @@
         "evPct": -2.5,
         "oddsSource": "Avg Market Odds",
         "home": "Eastleigh",
-        "away": "Worthing"
+        "away": "Worthing",
+        "actualScore": "1 Goals (1-0)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -2234,7 +2250,9 @@
         "evPct": -5.3,
         "oddsSource": "Avg Market Odds",
         "home": "Southend",
-        "away": "Hornchurch"
+        "away": "Hornchurch",
+        "actualScore": "3 Goals (2-1)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -2480,7 +2498,9 @@
         "evPct": 0.8,
         "oddsSource": "Avg Market Odds",
         "home": "Kelty Hearts",
-        "away": "Stirling"
+        "away": "Stirling",
+        "actualScore": "1 Goals (1-0)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -2726,7 +2746,9 @@
         "evPct": 1.1,
         "oddsSource": "Avg Market Odds",
         "home": "Bolton",
-        "away": "Burnley"
+        "away": "Burnley",
+        "actualScore": "3 Goals (2-1)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -2972,7 +2994,9 @@
         "evPct": -6.4,
         "oddsSource": "Avg Market Odds",
         "home": "Stoke",
-        "away": "Wrexham"
+        "away": "Wrexham",
+        "actualScore": "3 Goals (1-2)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -3464,7 +3488,9 @@
         "evPct": -7.6,
         "oddsSource": "Avg Market Odds",
         "home": "Solihull",
-        "away": "Tamworth"
+        "away": "Tamworth",
+        "actualScore": "4 Goals (3-1)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -3710,7 +3736,9 @@
         "evPct": -7.9,
         "oddsSource": "Avg Market Odds",
         "home": "Scunthorpe",
-        "away": "Altrincham"
+        "away": "Altrincham",
+        "actualScore": "3 Goals (0-3)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -3956,7 +3984,9 @@
         "evPct": -1.2,
         "oddsSource": "Avg Market Odds",
         "home": "Spartans",
-        "away": "Edinburgh City"
+        "away": "Edinburgh City",
+        "actualScore": "3 Goals (2-1)",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -4202,22 +4232,24 @@
         "evPct": 1.4,
         "oddsSource": "Avg Market Odds",
         "home": "Rotherham",
-        "away": "Rochdale"
+        "away": "Rochdale",
+        "actualScore": "5 Goals (2-3)",
+        "status": "Won"
       }
     ],
     "stake": 1,
     "combinedOdds": 78.62,
     "estReturn": 78.62,
     "targetDate": "2026-12-26",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-12-26T12:26:35.108Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 10,
+    "legsWon": 6,
+    "legsLost": 3,
+    "legsPending": 1,
     "legsTotal": 10,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 67
   },
   {
     "id": "acca_1798286981994_572",
@@ -4467,7 +4499,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Fulham",
-        "away": "Brighton"
+        "away": "Brighton",
+        "actualScore": "1 HT Goals",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -4713,7 +4747,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Ipswich",
-        "away": "Brentford"
+        "away": "Brentford",
+        "actualScore": "1 Cards",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -4959,7 +4995,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Lincoln",
-        "away": "West Brom"
+        "away": "West Brom",
+        "actualScore": "4 SOT",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -5205,7 +5243,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Huddersfield",
-        "away": "Blackpool"
+        "away": "Blackpool",
+        "actualScore": "28 Fouls",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -5451,7 +5491,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Luton",
-        "away": "Bromley"
+        "away": "Bromley",
+        "actualScore": "5-0",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -5697,7 +5739,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Exeter",
-        "away": "Newport County"
+        "away": "Newport County",
+        "actualScore": "0-2",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -5943,7 +5987,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Shrewsbury",
-        "away": "Swindon"
+        "away": "Swindon",
+        "actualScore": "0-1",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -6189,7 +6235,9 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Aldershot",
-        "away": "Woking"
+        "away": "Woking",
+        "actualScore": "11 Corners",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -6435,7 +6483,9 @@
         "evPct": -2.5,
         "oddsSource": "Avg Market Odds",
         "home": "Eastleigh",
-        "away": "Worthing"
+        "away": "Worthing",
+        "actualScore": "1 Goals (1-0)",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -6681,22 +6731,24 @@
         "evPct": 0.1,
         "oddsSource": "Model Odds",
         "home": "Southend",
-        "away": "Hornchurch"
+        "away": "Hornchurch",
+        "actualScore": "2-1",
+        "status": "Won"
       }
     ],
     "stake": 1,
     "combinedOdds": 73.08,
     "estReturn": 73.08,
     "targetDate": "2026-12-26",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-12-26T12:09:41.994Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 10,
+    "legsWon": 7,
+    "legsLost": 3,
+    "legsPending": 0,
     "legsTotal": 10,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 70
   },
   {
     "id": "acca_1798284558299_837",
@@ -6946,7 +6998,9 @@
         "evPct": -3.7,
         "oddsSource": "Avg Market Odds",
         "home": "Dumbarton",
-        "away": "Clyde"
+        "away": "Clyde",
+        "actualScore": "1-1",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -7192,7 +7246,9 @@
         "evPct": -14.3,
         "oddsSource": "Avg Market Odds",
         "home": "Ipswich",
-        "away": "Brentford"
+        "away": "Brentford",
+        "actualScore": "0-0",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -7438,7 +7494,9 @@
         "evPct": -11.6,
         "oddsSource": "Avg Market Odds",
         "home": "Fulham",
-        "away": "Brighton"
+        "away": "Brighton",
+        "actualScore": "0-4",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -7684,7 +7742,9 @@
         "evPct": -8.8,
         "oddsSource": "Avg Market Odds",
         "home": "Lincoln",
-        "away": "West Brom"
+        "away": "West Brom",
+        "actualScore": "0-0",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -7930,22 +7990,24 @@
         "evPct": -14.4,
         "oddsSource": "Avg Market Odds",
         "home": "Cheltenham",
-        "away": "Port Vale"
+        "away": "Port Vale",
+        "actualScore": "1-1",
+        "status": "Lost"
       }
     ],
     "stake": 1,
     "combinedOdds": 19.6,
     "estReturn": 19.6,
     "targetDate": "2026-12-26",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-12-26T11:29:18.299Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 5,
+    "legsWon": 1,
+    "legsLost": 4,
+    "legsPending": 0,
     "legsTotal": 5,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 20
   },
   {
     "id": "acca_1798284104726_167",
@@ -8195,7 +8257,9 @@
         "evPct": -3.6,
         "oddsSource": "Avg Market Odds",
         "home": "Barnet",
-        "away": "Colchester"
+        "away": "Colchester",
+        "actualScore": "2-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -8441,7 +8505,9 @@
         "evPct": -1.7,
         "oddsSource": "Avg Market Odds",
         "home": "Chesterfield",
-        "away": "Northampton"
+        "away": "Northampton",
+        "actualScore": "3-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -8687,7 +8753,9 @@
         "evPct": -2.2,
         "oddsSource": "Avg Market Odds",
         "home": "Dunfermline",
-        "away": "Raith"
+        "away": "Raith",
+        "actualScore": "1-0",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -8933,7 +9001,9 @@
         "evPct": -10.3,
         "oddsSource": "Avg Market Odds",
         "home": "Wolves",
-        "away": "Swansea"
+        "away": "Swansea",
+        "actualScore": "2-2",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -9179,7 +9249,9 @@
         "evPct": -3.7,
         "oddsSource": "Avg Market Odds",
         "home": "QPR",
-        "away": "Bristol City"
+        "away": "Bristol City",
+        "actualScore": "1-1",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -9425,7 +9497,9 @@
         "evPct": 1.5,
         "oddsSource": "Avg Market Odds",
         "home": "Oxford",
-        "away": "Plymouth"
+        "away": "Plymouth",
+        "actualScore": "0-2",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -9671,7 +9745,9 @@
         "evPct": -0.9,
         "oddsSource": "Avg Market Odds",
         "home": "Fleetwood Town",
-        "away": "Crewe"
+        "away": "Crewe",
+        "actualScore": "1-1",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -9917,7 +9993,9 @@
         "evPct": -1.4,
         "oddsSource": "Avg Market Odds",
         "home": "Hartlepool",
-        "away": "Boston Utd"
+        "away": "Boston Utd",
+        "actualScore": "3-1",
+        "status": "Won"
       },
       {
         "fixture": {
@@ -10163,7 +10241,9 @@
         "evPct": 5.6,
         "oddsSource": "Avg Market Odds",
         "home": "Cardiff",
-        "away": "Millwall"
+        "away": "Millwall",
+        "actualScore": "0-1",
+        "status": "Lost"
       },
       {
         "fixture": {
@@ -10409,22 +10489,24 @@
         "evPct": -2.6,
         "oddsSource": "Avg Market Odds",
         "home": "Portsmouth",
-        "away": "Watford"
+        "away": "Watford",
+        "actualScore": "4-4",
+        "status": "Lost"
       }
     ],
     "stake": 1,
     "combinedOdds": 253.79,
     "estReturn": 253.79,
     "targetDate": "2026-12-26",
-    "status": "Pending",
+    "status": "Lost",
     "githubSynced": true,
     "device": "Mobile Device",
     "createdAt": "2026-12-26T11:21:44.726Z",
-    "legsWon": 0,
-    "legsLost": 0,
-    "legsPending": 10,
+    "legsWon": 4,
+    "legsLost": 6,
+    "legsPending": 0,
     "legsTotal": 10,
-    "legAccuracyPct": 0
+    "legAccuracyPct": 40
   },
   {
     "id": "acca_1797087159939_48",
